@@ -1,0 +1,526 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "[PAD]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "[UNK]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "[CLS]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "[SEP]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 4,
+      "content": "[MASK]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Whitespace"
+  },
+  "post_processor": {
+    "type": "TemplateProcessing",
+    "single": [
+      {
+        "SpecialToken": {
+          "id": "[CLS]",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      },
+      {
+        "SpecialToken": {
+          "id": "[SEP]",
+          "type_id": 0
+        }
+      }
+    ],
+    "pair": [
+      {
+        "SpecialToken": {
+          "id": "[CLS]",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      },
+      {
+        "SpecialToken": {
+          "id": "[SEP]",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "B",
+          "type_id": 1
+        }
+      },
+      {
+        "SpecialToken": {
+          "id": "[SEP]",
+          "type_id": 1
+        }
+      }
+    ],
+    "special_tokens": {
+      "[CLS]": {
+        "id": "[CLS]",
+        "ids": [
+          2
+        ],
+        "tokens": [
+          "[CLS]"
+        ]
+      },
+      "[SEP]": {
+        "id": "[SEP]",
+        "ids": [
+          3
+        ],
+        "tokens": [
+          "[SEP]"
+        ]
+      }
+    }
+  },
+  "decoder": null,
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": "[UNK]",
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "[PAD]": 0,
+      "[UNK]": 1,
+      "[CLS]": 2,
+      "[SEP]": 3,
+      "[MASK]": 4,
+      ".": 5,
+      "D": 6,
+      "I": 7,
+      "N": 8,
+      "V": 9,
+      "a": 10,
+      "c": 11,
+      "d": 12,
+      "e": 13,
+      "f": 14,
+      "g": 15,
+      "h": 16,
+      "i": 17,
+      "l": 18,
+      "m": 19,
+      "n": 20,
+      "o": 21,
+      "p": 22,
+      "r": 23,
+      "s": 24,
+      "t": 25,
+      "u": 26,
+      "v": 27,
+      "x": 28,
+      "y": 29,
+      "al": 30,
+      "mo": 31,
+      "ai": 32,
+      "er": 33,
+      "it": 34,
+      "no": 35,
+      "ur": 36,
+      "Du": 37,
+      "In": 38,
+      "Ne": 39,
+      "Ve": 40,
+      "af": 41,
+      "an": 42,
+      "ar": 43,
+      "at": 44,
+      "av": 45,
+      "ch": 46,
+      "cr": 47,
+      "ct": 48,
+      "dat": 49,
+      "ex": 50,
+      "emo": 51,
+      "ect": 52,
+      "gu": 53,
+      "in": 54,
+      "io": 55,
+      "lo": 56,
+      "memo": 57,
+      "nal": 58,
+      "nin": 59,
+      "pan": 60,
+      "ry": 61,
+      "rai": 62,
+      "ss": 63,
+      "sai": 64,
+      "sio": 65,
+      "ter": 66,
+      "trai": 67,
+      "uss": 68,
+      "alit": 69,
+      "mono": 70,
+      "mouss": 71,
+      "ersai": 72,
+      "itect": 73,
+      "nomouss": 74,
+      "ure": 75,
+      "ural": 76,
+      "Dualit": 77,
+      "Inter": 78,
+      "Neural": 79,
+      "Venomouss": 80,
+      "aft": 81,
+      "arch": 82,
+      "aversai": 83,
+      "craft": 84,
+      "data": 85,
+      "expan": 86,
+      "gue": 87,
+      "logue": 88,
+      "memory": 89,
+      "ning": 90,
+      "sion": 91,
+      "training": 92,
+      "monologue": 93,
+      "itecture": 94,
+      "Duality": 95,
+      "Internal": 96,
+      "Venomoussaversai": 97,
+      "architecture": 98,
+      "expansion": 99
+    },
+    "merges": [
+      [
+        "a",
+        "l"
+      ],
+      [
+        "m",
+        "o"
+      ],
+      [
+        "a",
+        "i"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "i",
+        "t"
+      ],
+      [
+        "n",
+        "o"
+      ],
+      [
+        "u",
+        "r"
+      ],
+      [
+        "D",
+        "u"
+      ],
+      [
+        "I",
+        "n"
+      ],
+      [
+        "N",
+        "e"
+      ],
+      [
+        "V",
+        "e"
+      ],
+      [
+        "a",
+        "f"
+      ],
+      [
+        "a",
+        "n"
+      ],
+      [
+        "a",
+        "r"
+      ],
+      [
+        "a",
+        "t"
+      ],
+      [
+        "a",
+        "v"
+      ],
+      [
+        "c",
+        "h"
+      ],
+      [
+        "c",
+        "r"
+      ],
+      [
+        "c",
+        "t"
+      ],
+      [
+        "d",
+        "at"
+      ],
+      [
+        "e",
+        "x"
+      ],
+      [
+        "e",
+        "mo"
+      ],
+      [
+        "e",
+        "ct"
+      ],
+      [
+        "g",
+        "u"
+      ],
+      [
+        "i",
+        "n"
+      ],
+      [
+        "i",
+        "o"
+      ],
+      [
+        "l",
+        "o"
+      ],
+      [
+        "m",
+        "emo"
+      ],
+      [
+        "n",
+        "al"
+      ],
+      [
+        "n",
+        "in"
+      ],
+      [
+        "p",
+        "an"
+      ],
+      [
+        "r",
+        "y"
+      ],
+      [
+        "r",
+        "ai"
+      ],
+      [
+        "s",
+        "s"
+      ],
+      [
+        "s",
+        "ai"
+      ],
+      [
+        "s",
+        "io"
+      ],
+      [
+        "t",
+        "er"
+      ],
+      [
+        "t",
+        "rai"
+      ],
+      [
+        "u",
+        "ss"
+      ],
+      [
+        "al",
+        "it"
+      ],
+      [
+        "mo",
+        "no"
+      ],
+      [
+        "mo",
+        "uss"
+      ],
+      [
+        "er",
+        "sai"
+      ],
+      [
+        "it",
+        "ect"
+      ],
+      [
+        "no",
+        "mouss"
+      ],
+      [
+        "ur",
+        "e"
+      ],
+      [
+        "ur",
+        "al"
+      ],
+      [
+        "Du",
+        "alit"
+      ],
+      [
+        "In",
+        "ter"
+      ],
+      [
+        "Ne",
+        "ural"
+      ],
+      [
+        "Ve",
+        "nomouss"
+      ],
+      [
+        "af",
+        "t"
+      ],
+      [
+        "ar",
+        "ch"
+      ],
+      [
+        "av",
+        "ersai"
+      ],
+      [
+        "cr",
+        "aft"
+      ],
+      [
+        "dat",
+        "a"
+      ],
+      [
+        "ex",
+        "pan"
+      ],
+      [
+        "gu",
+        "e"
+      ],
+      [
+        "lo",
+        "gue"
+      ],
+      [
+        "memo",
+        "ry"
+      ],
+      [
+        "nin",
+        "g"
+      ],
+      [
+        "sio",
+        "n"
+      ],
+      [
+        "trai",
+        "ning"
+      ],
+      [
+        "mono",
+        "logue"
+      ],
+      [
+        "itect",
+        "ure"
+      ],
+      [
+        "Dualit",
+        "y"
+      ],
+      [
+        "Inter",
+        "nal"
+      ],
+      [
+        "Venomouss",
+        "aversai"
+      ],
+      [
+        "arch",
+        "itecture"
+      ],
+      [
+        "expan",
+        "sion"
+      ]
+    ]
+  }
+}
